@@ -116,3 +116,5 @@ MongoDB tests create and remove their own randomly named databases on loopback. 
 ## Deployment scope
 
 The ZIP is a working single-server demo and a starting point for a pharmacy pilot. It does not publish the app or change the GitHub repository. It uses browser identities for customers and shared keys for staff. Before public use, add individual authenticated accounts, audit logs, abuse protection, verified inventory and pharmacy review procedures. Configure HTTPS, set `PUBLIC_ORIGIN` to the external origin without a trailing slash and set `SECURE_COOKIES=true`. Use a reverse proxy that forwards WebSocket upgrades. For a large network, add server-side query pagination and distribute change events across instances.
+🚀 [Live Website – MediFind](https://medifind-hyderabad-bibek.dependablekumquat128.chatgpt.site) 
+This is the link for the website....
