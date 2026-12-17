@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+data/
+node_modules/
+dist/
+service-account*.json
+firebase-admin*.json
+*.log
+.DS_Store
+demo.cjs
+THIRD-PARTY-NOTICES.txt

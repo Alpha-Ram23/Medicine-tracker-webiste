@@ -1,18 +1,35 @@
 {
   "name": "medicine_tracker_website",
-  "version": "1.0.0",
-  "main": "script.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+  "version": "2.2.0",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13"
   },
-  "keywords": [],
-  "author": "",
+  "scripts": {
+    "build": "node build.mjs",
+    "prestart": "npm run build",
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "test:mongo": "node --test test/mongo.test.js",
+    "release": "npm run build && node release.mjs"
+  },
   "license": "ISC",
-  "description": "",
+  "description": "Medicine Availability Tracker \u2013 pharmacy stock, alerts and pickup reservations",
   "dependencies": {
-    "cors": "^2.8.5",
     "express": "^5.1.0",
-    "mongoose": "^8.16.5"
+    "mongoose": "^8.16.5",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "lucide-react": "^0.542.0",
+    "esbuild": "^0.25.9",
+    "tailwindcss": "^4.1.13",
+    "@tailwindcss/node": "^4.1.13",
+    "tesseract.js": "^6.0.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.2.6",
+    "firebase": "^12.1.0"
   }
 }

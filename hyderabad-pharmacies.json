@@ -1,0 +1,2610 @@
+{
+  "attribution": "© OpenStreetMap contributors",
+  "license": "Open Database License 1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source": "https://download.geofabrik.de/asia/india/southern-zone/southern-zone-261216.osm.pbf",
+  "snapshot": "2026-12-16",
+  "changes": "Named pharmacy nodes and way centres in the Hyderabad area. Excludes generic names, selected ambiguous entries and likely duplicates. Nearby locality labels use approximate centres.",
+  "areas": [
+    [
+      "AS Rao Nagar",
+      17.479869,
+      78.550965
+    ],
+    [
+      "Abids",
+      17.389478,
+      78.477182
+    ],
+    [
+      "Afzalgunj",
+      17.3735,
+      78.476338
+    ],
+    [
+      "Al-Jabri Colony",
+      17.281392,
+      78.47457
+    ],
+    [
+      "Aliabad",
+      17.34563,
+      78.47268
+    ],
+    [
+      "Almasguda",
+      17.308334,
+      78.533049
+    ],
+    [
+      "Alwal",
+      17.502229,
+      78.508858
+    ],
+    [
+      "Ameerpet",
+      17.437501,
+      78.448251
+    ],
+    [
+      "Attapur",
+      17.367224,
+      78.430728
+    ],
+    [
+      "BHEL Township",
+      17.491104,
+      78.305576
+    ],
+    [
+      "Bachupally",
+      17.541055,
+      78.363548
+    ],
+    [
+      "Bahadurpura",
+      17.357067,
+      78.454542
+    ],
+    [
+      "Bairamalguda",
+      17.34216,
+      78.545763
+    ],
+    [
+      "Balaji Nagar",
+      17.514893,
+      78.557151
+    ],
+    [
+      "Balkampet",
+      17.446923,
+      78.450451
+    ],
+    [
+      "Bandlaguda",
+      17.371488,
+      78.572727
+    ],
+    [
+      "Banjara Hills",
+      17.417746,
+      78.439901
+    ],
+    [
+      "Barkas",
+      17.311691,
+      78.483821
+    ],
+    [
+      "Barkatpura",
+      17.392612,
+      78.496968
+    ],
+    [
+      "Basheer Bagh",
+      17.40539,
+      78.477645
+    ],
+    [
+      "Begum Bazaar",
+      17.373079,
+      78.470555
+    ],
+    [
+      "Begumpet",
+      17.446195,
+      78.463016
+    ],
+    [
+      "Bharath Nagar",
+      17.46539,
+      78.428993
+    ],
+    [
+      "Boduppal",
+      17.420075,
+      78.582784
+    ],
+    [
+      "Boiguda",
+      17.428636,
+      78.496996
+    ],
+    [
+      "Bolarum",
+      17.529823,
+      78.515506
+    ],
+    [
+      "Bollaram",
+      17.55425,
+      78.353037
+    ],
+    [
+      "Borabanda",
+      17.45167,
+      78.415421
+    ],
+    [
+      "Bowrampet",
+      17.561036,
+      78.398218
+    ],
+    [
+      "Budvel",
+      17.33298,
+      78.406191
+    ],
+    [
+      "Chaderghat",
+      17.382033,
+      78.492534
+    ],
+    [
+      "Chaitanyapuri",
+      17.373017,
+      78.536264
+    ],
+    [
+      "Champapet",
+      17.344571,
+      78.516972
+    ],
+    [
+      "Chandanagar",
+      17.493609,
+      78.324643
+    ],
+    [
+      "Chandrayangutta",
+      17.324696,
+      78.481356
+    ],
+    [
+      "Cherlapally",
+      17.468746,
+      78.602486
+    ],
+    [
+      "Chikkadpally",
+      17.400939,
+      78.497632
+    ],
+    [
+      "Chilkalguda",
+      17.431532,
+      78.507162
+    ],
+    [
+      "Chintalkunta",
+      17.34411,
+      78.563678
+    ],
+    [
+      "Dabeerpura",
+      17.367843,
+      78.48719
+    ],
+    [
+      "Dilsukh Nagar",
+      17.368868,
+      78.52562
+    ],
+    [
+      "Doolapally",
+      17.546375,
+      78.467812
+    ],
+    [
+      "Erragadda",
+      17.4488,
+      78.435607
+    ],
+    [
+      "Falaknuma",
+      17.333653,
+      78.467748
+    ],
+    [
+      "Fateh Nagar",
+      17.458155,
+      78.451337
+    ],
+    [
+      "Financial District",
+      17.412983,
+      78.338635
+    ],
+    [
+      "Gachibowli",
+      17.443622,
+      78.351964
+    ],
+    [
+      "Gaddiannaram",
+      17.363684,
+      78.523971
+    ],
+    [
+      "Gagan Pahad",
+      17.298825,
+      78.417509
+    ],
+    [
+      "Gajularamaram",
+      17.527176,
+      78.420008
+    ],
+    [
+      "Gandhi Nagar",
+      17.412345,
+      78.489919
+    ],
+    [
+      "Gandimaisamma",
+      17.575075,
+      78.423577
+    ],
+    [
+      "Gandipet",
+      17.387255,
+      78.320471
+    ],
+    [
+      "Ghatkesar",
+      17.451084,
+      78.684302
+    ],
+    [
+      "Golconda",
+      17.387329,
+      78.405734
+    ],
+    [
+      "Goshamahal",
+      17.380576,
+      78.468846
+    ],
+    [
+      "Gudimalkapur",
+      17.38792,
+      78.437117
+    ],
+    [
+      "Gunrock Enclave",
+      17.457471,
+      78.49643
+    ],
+    [
+      "Gurramguda",
+      17.294206,
+      78.567526
+    ],
+    [
+      "HITEC City",
+      17.450806,
+      78.383454
+    ],
+    [
+      "Habsiguda",
+      17.415476,
+      78.542692
+    ],
+    [
+      "Hafiz Baba Nagar",
+      17.326538,
+      78.491102
+    ],
+    [
+      "Hayathnagar",
+      17.328115,
+      78.60454
+    ],
+    [
+      "Himayat Nagar",
+      17.403968,
+      78.483456
+    ],
+    [
+      "Hussaini Alam",
+      17.361886,
+      78.466751
+    ],
+    [
+      "Hyderguda",
+      17.401279,
+      78.480489
+    ],
+    [
+      "Idpl",
+      17.480603,
+      78.45177
+    ],
+    [
+      "Injapur",
+      17.299431,
+      78.585285
+    ],
+    [
+      "Jagadgirigutta",
+      17.502042,
+      78.426075
+    ],
+    [
+      "Jahanuma",
+      17.343352,
+      78.461464
+    ],
+    [
+      "Jalapally",
+      17.283711,
+      78.450416
+    ],
+    [
+      "Jawahar Nagar",
+      17.407663,
+      78.492802
+    ],
+    [
+      "Jawahar Nagar",
+      17.510044,
+      78.559009
+    ],
+    [
+      "Jeedimetla Village",
+      17.509652,
+      78.478657
+    ],
+    [
+      "Jillelaguda",
+      17.331608,
+      78.524708
+    ],
+    [
+      "Jubilee Hills",
+      17.430836,
+      78.410288
+    ],
+    [
+      "KPHB Colony",
+      17.492207,
+      78.397364
+    ],
+    [
+      "Kacheguda",
+      17.390423,
+      78.497812
+    ],
+    [
+      "Kanchan Bagh",
+      17.340194,
+      78.509945
+    ],
+    [
+      "Kapra",
+      17.484636,
+      78.561009
+    ],
+    [
+      "Karmanghat",
+      17.341006,
+      78.532975
+    ],
+    [
+      "Karvan",
+      17.369108,
+      78.449675
+    ],
+    [
+      "Katedan",
+      17.302684,
+      78.439821
+    ],
+    [
+      "Kavadiguda",
+      17.422702,
+      78.49177
+    ],
+    [
+      "Keesara",
+      17.524931,
+      78.666534
+    ],
+    [
+      "Khairatabad",
+      17.411771,
+      78.4622
+    ],
+    [
+      "Khajaguda",
+      17.41722,
+      78.365611
+    ],
+    [
+      "Khilwat",
+      17.356212,
+      78.468374
+    ],
+    [
+      "Kishan Bagh",
+      17.357526,
+      78.44485
+    ],
+    [
+      "Kokapet",
+      17.394862,
+      78.336521
+    ],
+    [
+      "Kondapur",
+      17.458791,
+      78.373056
+    ],
+    [
+      "Kothaguda",
+      17.458705,
+      78.36388
+    ],
+    [
+      "Koti",
+      17.384731,
+      78.483664
+    ],
+    [
+      "Kukatpally",
+      17.493084,
+      78.405441
+    ],
+    [
+      "Kushaiguda",
+      17.482545,
+      78.572644
+    ],
+    [
+      "LB Nagar",
+      17.350162,
+      78.551094
+    ],
+    [
+      "Lakdi-ka-pul",
+      17.405368,
+      78.459949
+    ],
+    [
+      "Langar Hauz",
+      17.377629,
+      78.421632
+    ],
+    [
+      "Lingampally",
+      17.488183,
+      78.316112
+    ],
+    [
+      "Madhapur",
+      17.440892,
+      78.39163
+    ],
+    [
+      "Madinaguda",
+      17.491795,
+      78.342306
+    ],
+    [
+      "Mailardevpally",
+      17.320022,
+      78.446059
+    ],
+    [
+      "Malakpet",
+      17.373671,
+      78.499648
+    ],
+    [
+      "Malkajgiri",
+      17.451176,
+      78.5369
+    ],
+    [
+      "Mallampet",
+      17.557426,
+      78.36328
+    ],
+    [
+      "Mallepally",
+      17.392073,
+      78.454613
+    ],
+    [
+      "Manikonda",
+      17.403707,
+      78.376615
+    ],
+    [
+      "Mansoorabad",
+      17.354177,
+      78.565291
+    ],
+    [
+      "Marredpally",
+      17.450794,
+      78.504897
+    ],
+    [
+      "Masab Tank",
+      17.402962,
+      78.450754
+    ],
+    [
+      "Masjid Banda",
+      17.467037,
+      78.341517
+    ],
+    [
+      "Medpally",
+      17.407579,
+      78.60053
+    ],
+    [
+      "Mehdipatnam",
+      17.394263,
+      78.434251
+    ],
+    [
+      "Miyapur",
+      17.498161,
+      78.356763
+    ],
+    [
+      "Moghalpura",
+      17.357528,
+      78.477084
+    ],
+    [
+      "Moosapet",
+      17.468531,
+      78.42067
+    ],
+    [
+      "Moosarambagh",
+      17.374353,
+      78.516083
+    ],
+    [
+      "Moula Ali",
+      17.46171,
+      78.55714
+    ],
+    [
+      "Musheerabad",
+      17.414675,
+      78.506822
+    ],
+    [
+      "Mustafa Hills",
+      17.295089,
+      78.467145
+    ],
+    [
+      "Nacharam",
+      17.428494,
+      78.55281
+    ],
+    [
+      "Nacharam Industrial Area",
+      17.4335,
+      78.566425
+    ],
+    [
+      "Nagaram",
+      17.489183,
+      78.601727
+    ],
+    [
+      "Nagole",
+      17.377531,
+      78.560123
+    ],
+    [
+      "Nallakunta",
+      17.3975,
+      78.50557
+    ],
+    [
+      "Nampally",
+      17.391852,
+      78.466005
+    ],
+    [
+      "Narayanguda",
+      17.398116,
+      78.488501
+    ],
+    [
+      "Narsingi",
+      17.391519,
+      78.359892
+    ],
+    [
+      "Navirman Nagar",
+      17.412057,
+      78.418318
+    ],
+    [
+      "Nawab Saheb Kunta",
+      17.339792,
+      78.457836
+    ],
+    [
+      "Neredmet",
+      17.470446,
+      78.536005
+    ],
+    [
+      "Nizampet",
+      17.515397,
+      78.381716
+    ],
+    [
+      "Pahadi Sharif",
+      17.272724,
+      78.473889
+    ],
+    [
+      "Panjagutta",
+      17.425424,
+      78.451752
+    ],
+    [
+      "Patancheru",
+      17.528609,
+      78.267425
+    ],
+    [
+      "Peerzadiguda",
+      17.3945,
+      78.592525
+    ],
+    [
+      "Pragathi Nagar",
+      17.520015,
+      78.396888
+    ],
+    [
+      "Purani Haveli",
+      17.366349,
+      78.480538
+    ],
+    [
+      "Quba Colony",
+      17.292201,
+      78.471912
+    ],
+    [
+      "Qutubullapur",
+      17.504712,
+      78.458916
+    ],
+    [
+      "Rajeev Gruha Kalpa",
+      17.429664,
+      78.669609
+    ],
+    [
+      "Rajendra Nagar",
+      17.320031,
+      78.40201
+    ],
+    [
+      "Ram Nagar",
+      17.411423,
+      78.507608
+    ],
+    [
+      "Rasoolpura",
+      17.447157,
+      78.478604
+    ],
+    [
+      "SR Nagar",
+      17.445231,
+      78.444912
+    ],
+    [
+      "Safilguda",
+      17.466515,
+      78.539874
+    ],
+    [
+      "Saidabad",
+      17.359533,
+      78.514798
+    ],
+    [
+      "Saifabad",
+      17.404788,
+      78.465837
+    ],
+    [
+      "Sainikpuri",
+      17.489215,
+      78.542489
+    ],
+    [
+      "Saket",
+      17.495675,
+      78.575906
+    ],
+    [
+      "Sanath Nagar",
+      17.452259,
+      78.444671
+    ],
+    [
+      "Saroor Nagar",
+      17.356402,
+      78.531895
+    ],
+    [
+      "Satavahana Nagar",
+      17.49997,
+      78.400279
+    ],
+    [
+      "Sathamrai",
+      17.289152,
+      78.418045
+    ],
+    [
+      "Secunderabad",
+      17.439,
+      78.499
+    ],
+    [
+      "Shah Ali Banda",
+      17.353054,
+      78.471754
+    ],
+    [
+      "Shaikpet",
+      17.405795,
+      78.400654
+    ],
+    [
+      "Sitaphalmandi",
+      17.429733,
+      78.517426
+    ],
+    [
+      "Somajiguda",
+      17.425505,
+      78.45852
+    ],
+    [
+      "Swarnagiri Colony",
+      17.415788,
+      78.641574
+    ],
+    [
+      "Tarnaka",
+      17.428,
+      78.539
+    ],
+    [
+      "Tirumalagiri",
+      17.474672,
+      78.506951
+    ],
+    [
+      "Tolichowki",
+      17.40029,
+      78.411805
+    ],
+    [
+      "Uppal",
+      17.402509,
+      78.561256
+    ],
+    [
+      "Upperpally",
+      17.35768,
+      78.420001
+    ],
+    [
+      "Uppuguda",
+      17.340814,
+      78.484183
+    ],
+    [
+      "Vanasthalipuram",
+      17.330318,
+      78.568278
+    ],
+    [
+      "Vengal Rao Nagar",
+      17.442681,
+      78.435445
+    ],
+    [
+      "Venkatapuram",
+      17.496189,
+      78.504311
+    ],
+    [
+      "Vidyanagar",
+      17.401935,
+      78.509581
+    ],
+    [
+      "Vijay Nagar Colony",
+      17.398187,
+      78.452685
+    ],
+    [
+      "Yakutpura",
+      17.358628,
+      78.485805
+    ],
+    [
+      "Yapral",
+      17.503054,
+      78.540798
+    ],
+    [
+      "Yousufguda",
+      17.43875,
+      78.427987
+    ],
+    [
+      "Zamistanpur",
+      17.41526,
+      78.501498
+    ]
+  ],
+  "stores": [
+    {
+      "name": "Vishu Medical Hall",
+      "id": "node/1435322781",
+      "street": "Sai Nagar, Malkajgiri",
+      "area": "Near Malkajgiri",
+      "lat": 17.450843,
+      "lon": 78.531911
+    },
+    {
+      "name": "Gokul Medical Hall",
+      "id": "node/1438259298",
+      "street": "Malkajgiri",
+      "lat": 17.449982,
+      "lon": 78.53536
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/2217968809",
+      "street": "Telecom nagaar",
+      "area": "Near Khajaguda",
+      "lat": 17.434165,
+      "lon": 78.368627
+    },
+    {
+      "name": "Srinivasa medical & general",
+      "id": "node/5386342322",
+      "street": "Vijaynagar Colony Road",
+      "area": "Near Vijay Nagar Colony",
+      "lat": 17.395489,
+      "lon": 78.453996
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/5405055293",
+      "street": "Gachibowli",
+      "lat": 17.437203,
+      "lon": 78.366046
+    },
+    {
+      "name": "Srinivas Medicals",
+      "id": "node/5826302746",
+      "street": "Kamala Nagar",
+      "area": "Near Vanasthalipuram",
+      "lat": 17.330108,
+      "lon": 78.577972
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6213315086",
+      "street": "Sai Nagar Colony Road",
+      "area": "Near Medpally",
+      "lat": 17.40204,
+      "lon": 78.606119
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/6935221548",
+      "street": "Military Dairy Farm Road",
+      "area": "Near Idpl",
+      "lat": 17.482171,
+      "lon": 78.478694
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6935569216",
+      "street": "RR NAGAR",
+      "area": "Near Tirumalagiri",
+      "lat": 17.482271,
+      "lon": 78.480644
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7243994942",
+      "street": "Kamalanagar",
+      "area": "Near Vanasthalipuram",
+      "lat": 17.329471,
+      "lon": 78.579767
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7244134414",
+      "street": "Subdranagar",
+      "area": "Near Vanasthalipuram",
+      "lat": 17.328705,
+      "lon": 78.583928
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7244140120",
+      "street": "MG Road",
+      "area": "Near Patancheru",
+      "lat": 17.530924,
+      "lon": 78.265136
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7244207446",
+      "street": "Huda Sai Nagar",
+      "area": "Near Vanasthalipuram",
+      "lat": 17.332294,
+      "lon": 78.575509
+    },
+    {
+      "name": "Sarala Medical & General Stores",
+      "id": "node/7863571046",
+      "street": "Cine Town Lane",
+      "area": "Near Miyapur",
+      "lat": 17.496975,
+      "lon": 78.359301
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/8111077945",
+      "street": "Nacharam road",
+      "area": "Near Nacharam",
+      "lat": 17.429454,
+      "lon": 78.551972
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/8386705331",
+      "street": "MMTS Road",
+      "area": "Near Chandanagar",
+      "lat": 17.492166,
+      "lon": 78.331772
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/9903874813",
+      "street": "Siddartha Nagar Road number 3",
+      "area": "Near Vengal Rao Nagar",
+      "lat": 17.44089,
+      "lon": 78.434809
+    },
+    {
+      "name": "Appollo Pharmacy",
+      "id": "node/10279842274",
+      "street": "Panjagutta Main Road",
+      "area": "Near Panjagutta",
+      "lat": 17.423988,
+      "lon": 78.454286
+    },
+    {
+      "name": "Arogya Medicals",
+      "id": "node/10279842275",
+      "street": "Panjagutta Main Road",
+      "area": "Near Panjagutta",
+      "lat": 17.423825,
+      "lon": 78.454287
+    },
+    {
+      "name": "Bhargav Medicals",
+      "id": "node/10279842276",
+      "street": "Panjagutta Main Road",
+      "area": "Near Panjagutta",
+      "lat": 17.423764,
+      "lon": 78.454332
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "way/357414395",
+      "street": "Vijayapuri Colony",
+      "area": "Near Uppal",
+      "lat": 17.401203,
+      "lon": 78.565668
+    },
+    {
+      "name": "MedPlus",
+      "id": "way/1471529494",
+      "street": "Nallagandla Road",
+      "area": "Near Lingampally",
+      "lat": 17.467636,
+      "lon": 78.309527
+    },
+    {
+      "name": "Ayodhya Medical & general stores",
+      "id": "way/1544751877",
+      "street": "North Street",
+      "area": "Near Erragadda",
+      "lat": 17.456354,
+      "lon": 78.436743
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/349267752",
+      "area": "Near Madhapur",
+      "lat": 17.441119,
+      "lon": 78.392217
+    },
+    {
+      "name": "Sai Krishna Medical Hall",
+      "id": "node/352750003",
+      "area": "Near SR Nagar",
+      "lat": 17.44267,
+      "lon": 78.441549
+    },
+    {
+      "name": "Sri Sathya Sai Medical & General Stores",
+      "id": "node/352750005",
+      "area": "Near SR Nagar",
+      "lat": 17.442333,
+      "lon": 78.442189,
+      "landmark": "Near Srinivas Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/538425759",
+      "area": "Near Ameerpet",
+      "lat": 17.438709,
+      "lon": 78.450371
+    },
+    {
+      "name": "Healthcare medical hall",
+      "id": "node/626897100",
+      "area": "Near Dabeerpura",
+      "lat": 17.367472,
+      "lon": 78.486492
+    },
+    {
+      "name": "Deluxe Medical Hall",
+      "id": "node/626897106",
+      "area": "Near Dabeerpura",
+      "lat": 17.367544,
+      "lon": 78.487576
+    },
+    {
+      "name": "Reliable medical hall",
+      "id": "node/626897116",
+      "area": "Near Purani Haveli",
+      "lat": 17.367503,
+      "lon": 78.483102
+    },
+    {
+      "name": "Koundinya Medical&General Stores",
+      "id": "node/634123952",
+      "area": "Near Ram Nagar",
+      "lat": 17.407472,
+      "lon": 78.512324,
+      "landmark": "Near Adikmet"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/634124246",
+      "area": "Near Vidyanagar",
+      "lat": 17.402394,
+      "lon": 78.509626
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/675642470",
+      "area": "Near Gandhi Nagar",
+      "lat": 17.409221,
+      "lon": 78.489019,
+      "landmark": "Near Jawahar Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/698705213",
+      "area": "Near Navirman Nagar",
+      "lat": 17.417259,
+      "lon": 78.411821,
+      "landmark": "Near Film Nagar"
+    },
+    {
+      "name": "Vasu Medical Store",
+      "id": "node/726720120",
+      "area": "Near Himayat Nagar",
+      "lat": 17.402194,
+      "lon": 78.483386
+    },
+    {
+      "name": "Apollo",
+      "id": "node/813571747",
+      "area": "Near Sitaphalmandi",
+      "lat": 17.436252,
+      "lon": 78.518559,
+      "landmark": "Near Nandanar Nagar"
+    },
+    {
+      "name": "Apollo",
+      "id": "node/817354552",
+      "area": "Near Rasoolpura",
+      "lat": 17.443615,
+      "lon": 78.480425,
+      "landmark": "Near Sindhi Colony"
+    },
+    {
+      "name": "Balaji Pharmacy",
+      "id": "node/894004597",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.464722,
+      "lon": 78.483245,
+      "landmark": "Near Padmavathi Colony"
+    },
+    {
+      "name": "Sri Madhu Medicals",
+      "id": "node/1050823722",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.462114,
+      "lon": 78.49116,
+      "landmark": "Near Wahab Nagar"
+    },
+    {
+      "name": "Sai Dutta Health Needs",
+      "id": "node/1050823786",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.46225,
+      "lon": 78.491334,
+      "landmark": "Near Wahab Nagar"
+    },
+    {
+      "name": "Priya Homeo Pharmacy",
+      "id": "node/1050823788",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.462274,
+      "lon": 78.491996,
+      "landmark": "Near Wahab Nagar"
+    },
+    {
+      "name": "Srinivasa Medicals",
+      "id": "node/1050827321",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.464249,
+      "lon": 78.484197,
+      "landmark": "Near Padmavathi Colony"
+    },
+    {
+      "name": "Tirumala Medicals",
+      "id": "node/1066040581",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.463241,
+      "lon": 78.491398,
+      "landmark": "Near AWHO Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/1215213707",
+      "area": "Near Kothaguda",
+      "lat": 17.463388,
+      "lon": 78.367021,
+      "landmark": "Near Jubilee Gardens"
+    },
+    {
+      "name": "Hetero",
+      "id": "node/1215737491",
+      "area": "Near Kothaguda",
+      "lat": 17.463447,
+      "lon": 78.367026,
+      "landmark": "Near Jubilee Gardens"
+    },
+    {
+      "name": "Tirumala Medical Hall",
+      "id": "node/1271907353",
+      "area": "Near Tirumalagiri",
+      "lat": 17.477599,
+      "lon": 78.51065,
+      "landmark": "Near Lal Bazaar"
+    },
+    {
+      "name": "Apollo 24 Pharmacy",
+      "id": "node/1271907355",
+      "area": "Near Tirumalagiri",
+      "lat": 17.477385,
+      "lon": 78.510574,
+      "landmark": "Near Lal Bazaar"
+    },
+    {
+      "name": "Mediplus",
+      "id": "node/1713940490",
+      "area": "Near Nagole",
+      "lat": 17.374119,
+      "lon": 78.55851,
+      "landmark": "Near Ananda Nagar"
+    },
+    {
+      "name": "Med Plus Medical Store",
+      "id": "node/1883471859",
+      "area": "Near Ameerpet",
+      "lat": 17.430043,
+      "lon": 78.438798,
+      "landmark": "Near Yellareddyguda"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/1947410130",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.455466,
+      "lon": 78.498298,
+      "landmark": "Near Vikrampuri"
+    },
+    {
+      "name": "Hetero Pharmacy",
+      "id": "node/2023647100",
+      "area": "Near KPHB Colony",
+      "lat": 17.487423,
+      "lon": 78.395329,
+      "landmark": "Near Phase 3"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/2217968805",
+      "area": "Near Khajaguda",
+      "lat": 17.433917,
+      "lon": 78.368868,
+      "landmark": "Near Telecom Nagar"
+    },
+    {
+      "name": "Uma Maheswara Medical and General Store",
+      "id": "node/2375813002",
+      "area": "Near Hayathnagar",
+      "lat": 17.340531,
+      "lon": 78.626031,
+      "landmark": "Near Dattatreya Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/2412772335",
+      "area": "Near Nagole",
+      "lat": 17.373899,
+      "lon": 78.561678,
+      "landmark": "Near Arunodaya Nagar"
+    },
+    {
+      "name": "Kodali Medicals",
+      "id": "node/2426818372",
+      "area": "Near Ameerpet",
+      "lat": 17.436671,
+      "lon": 78.444992
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/2632337047",
+      "area": "Near KPHB Colony",
+      "lat": 17.487483,
+      "lon": 78.395194,
+      "landmark": "Near Phase 3"
+    },
+    {
+      "name": "Hetero",
+      "id": "node/2708239888",
+      "area": "Near Vidyanagar",
+      "lat": 17.398919,
+      "lon": 78.512822,
+      "landmark": "Near Central Excise Colony"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/2708250115",
+      "area": "Near Vidyanagar",
+      "lat": 17.399098,
+      "lon": 78.512875,
+      "landmark": "Near Central Excise Colony"
+    },
+    {
+      "name": "Bhavani Medical Hall",
+      "id": "node/2710651432",
+      "area": "Near Vidyanagar",
+      "lat": 17.402076,
+      "lon": 78.513316,
+      "landmark": "Near Central Excise Colony"
+    },
+    {
+      "name": "Med Plus",
+      "id": "node/2710745213",
+      "area": "Near Vanasthalipuram",
+      "lat": 17.329796,
+      "lon": 78.569279
+    },
+    {
+      "name": "Goodlife Pharmacy",
+      "id": "node/2710995718",
+      "area": "Near Saifabad",
+      "lat": 17.405588,
+      "lon": 78.464822
+    },
+    {
+      "name": "Apollo",
+      "id": "node/2712669248",
+      "area": "Near Gandhi Nagar",
+      "lat": 17.41355,
+      "lon": 78.488485
+    },
+    {
+      "name": "Hetero",
+      "id": "node/2715282383",
+      "area": "Near Himayat Nagar",
+      "lat": 17.406482,
+      "lon": 78.484877,
+      "landmark": "Near Domalguda"
+    },
+    {
+      "name": "Amrutham Ayurveda Nilayam",
+      "id": "node/2779870176",
+      "area": "Near Gandhi Nagar",
+      "lat": 17.41046,
+      "lon": 78.485199,
+      "landmark": "Near Aravinda Nagar"
+    },
+    {
+      "name": "Aparna Pharmacy",
+      "id": "node/2787540713",
+      "area": "Near Lingampally",
+      "lat": 17.473977,
+      "lon": 78.309325,
+      "landmark": "Near Nallagandla"
+    },
+    {
+      "name": "Shalini Pharmacy",
+      "id": "node/2794745063",
+      "area": "Near Rasoolpura",
+      "lat": 17.440487,
+      "lon": 78.481955,
+      "landmark": "Near Sindhi Colony"
+    },
+    {
+      "name": "Bhavani Medical Stores",
+      "id": "node/2794745066",
+      "area": "Near Rasoolpura",
+      "lat": 17.440111,
+      "lon": 78.482475,
+      "landmark": "Near Krishna Nagar Colony"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/3010417732",
+      "area": "Near Miyapur",
+      "lat": 17.497025,
+      "lon": 78.354596
+    },
+    {
+      "name": "Sai Krishna Pharmacy",
+      "id": "node/3010422049",
+      "area": "Near Miyapur",
+      "lat": 17.506132,
+      "lon": 78.355114,
+      "landmark": "Near Jayaprakash Narayan Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/3388902012",
+      "area": "Near Kukatpally",
+      "lat": 17.494053,
+      "lon": 78.403187
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/3388904097",
+      "area": "Near Kukatpally",
+      "lat": 17.496462,
+      "lon": 78.405854,
+      "landmark": "Near Bhagyanagar Colony"
+    },
+    {
+      "name": "Pashupathi Medical store",
+      "id": "node/3395327470",
+      "area": "Near Himayat Nagar",
+      "lat": 17.407038,
+      "lon": 78.482642,
+      "landmark": "Near Domalguda"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4400658190",
+      "area": "Near SR Nagar",
+      "lat": 17.446779,
+      "lon": 78.447061
+    },
+    {
+      "name": "Medplus",
+      "id": "node/4407591791",
+      "area": "Near Banjara Hills",
+      "lat": 17.422209,
+      "lon": 78.430859,
+      "landmark": "Near Nandi Nagar"
+    },
+    {
+      "name": "Kamakshi Medicals",
+      "id": "node/4614311310",
+      "area": "Near Rasoolpura",
+      "lat": 17.440286,
+      "lon": 78.479768,
+      "landmark": "Near Bapu Bagh Colony"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4665332403",
+      "area": "Near Chandanagar",
+      "lat": 17.493487,
+      "lon": 78.332069,
+      "landmark": "Near Gangaram"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4672021893",
+      "area": "Near Jubilee Hills",
+      "lat": 17.420863,
+      "lon": 78.402564,
+      "landmark": "Near Prashasan Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4674755093",
+      "area": "Near Lingampally",
+      "lat": 17.487601,
+      "lon": 78.313659
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4674771291",
+      "area": "Near Lingampally",
+      "lat": 17.478785,
+      "lon": 78.320014,
+      "landmark": "Near Anand Nagar"
+    },
+    {
+      "name": "Vaidehi Medical Hall",
+      "id": "node/4674771689",
+      "area": "Near Lingampally",
+      "lat": 17.478118,
+      "lon": 78.320183,
+      "landmark": "Near Anand Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4677877511",
+      "area": "Near Navirman Nagar",
+      "lat": 17.417626,
+      "lon": 78.411422,
+      "landmark": "Near Film Nagar"
+    },
+    {
+      "name": "My Health Pharmacy",
+      "id": "node/4679535110",
+      "area": "Near Kondapur",
+      "lat": 17.474699,
+      "lon": 78.385248,
+      "landmark": "Near APHB Colony"
+    },
+    {
+      "name": "Good Health Medical & General Store",
+      "id": "node/4693618891",
+      "area": "Near Chandanagar",
+      "lat": 17.489565,
+      "lon": 78.328094,
+      "landmark": "Near Santhi Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4693618990",
+      "area": "Near Chandanagar",
+      "lat": 17.492082,
+      "lon": 78.327886,
+      "landmark": "Near Santhi Nagar"
+    },
+    {
+      "name": "Happy Pharmacy",
+      "id": "node/4693649489",
+      "area": "Near Chandanagar",
+      "lat": 17.492817,
+      "lon": 78.327908,
+      "landmark": "Near Santhi Nagar"
+    },
+    {
+      "name": "Kailash Medical & General Store",
+      "id": "node/4695594590",
+      "area": "Near Chandanagar",
+      "lat": 17.493129,
+      "lon": 78.327667,
+      "landmark": "Near Gangaram"
+    },
+    {
+      "name": "Vanaja Pharmacy",
+      "id": "node/4695632289",
+      "area": "Near Chandanagar",
+      "lat": 17.492163,
+      "lon": 78.327644,
+      "landmark": "Near Santhi Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4700634889",
+      "area": "Near Chandanagar",
+      "lat": 17.489024,
+      "lon": 78.323614,
+      "landmark": "Near Sivaji Nagar"
+    },
+    {
+      "name": "My Health Pharmacy",
+      "id": "node/4700634989",
+      "area": "Near Chandanagar",
+      "lat": 17.494089,
+      "lon": 78.332008,
+      "landmark": "Near Sri Ram Nagar Colony"
+    },
+    {
+      "name": "Padma Medical & General Stores",
+      "id": "node/4713368296",
+      "area": "Near Lingampally",
+      "lat": 17.479894,
+      "lon": 78.320136,
+      "landmark": "Near Anand Nagar"
+    },
+    {
+      "name": "R. R. Medical & General Stores",
+      "id": "node/4713368298",
+      "area": "Near Lingampally",
+      "lat": 17.479749,
+      "lon": 78.320119,
+      "landmark": "Near Anand Nagar"
+    },
+    {
+      "name": "Sri Sai Pharmacy",
+      "id": "node/4713381395",
+      "area": "Near Lingampally",
+      "lat": 17.48051,
+      "lon": 78.320251,
+      "landmark": "Near Anand Nagar"
+    },
+    {
+      "name": "Nakshatra Medical & General Stores",
+      "id": "node/4713433191",
+      "area": "Near Lingampally",
+      "lat": 17.483276,
+      "lon": 78.320634,
+      "landmark": "Near Adarsh Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4713465890",
+      "area": "Near Lingampally",
+      "lat": 17.479654,
+      "lon": 78.320103,
+      "landmark": "Near Anand Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/4716873492",
+      "area": "Near Navirman Nagar",
+      "lat": 17.414502,
+      "lon": 78.408945,
+      "landmark": "Near Film Nagar"
+    },
+    {
+      "name": "Abhinav Medical & General Store",
+      "id": "node/4752907441",
+      "area": "Near Lingampally",
+      "lat": 17.485153,
+      "lon": 78.32051,
+      "landmark": "Near Adarsh Nagar"
+    },
+    {
+      "name": "Health Care Medical & General Stores",
+      "id": "node/4764366410",
+      "area": "Near Lingampally",
+      "lat": 17.483605,
+      "lon": 78.315653,
+      "landmark": "Near Venkata Reddy Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/5178297919",
+      "area": "Near Financial District",
+      "lat": 17.429493,
+      "lon": 78.325435
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/5299367317",
+      "area": "Near Gachibowli",
+      "lat": 17.448813,
+      "lon": 78.357082,
+      "landmark": "Near Anjaiah Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/5405056433",
+      "area": "Near Gachibowli",
+      "lat": 17.441382,
+      "lon": 78.359429,
+      "landmark": "Near J V Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/5892276108",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.464587,
+      "lon": 78.483349,
+      "landmark": "Near Padmavathi Colony"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/5892276126",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.466603,
+      "lon": 78.493703,
+      "landmark": "Near AWHO Colony"
+    },
+    {
+      "name": "Esskay Medicals",
+      "id": "node/6191414037",
+      "area": "Near Madhapur",
+      "lat": 17.443975,
+      "lon": 78.386955,
+      "landmark": "Near Vittal Rao Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6191414042",
+      "area": "Near Madhapur",
+      "lat": 17.44364,
+      "lon": 78.387094,
+      "landmark": "Near Vittal Rao Nagar"
+    },
+    {
+      "name": "JN Pharmacy",
+      "id": "node/6191762118",
+      "area": "Near Madhapur",
+      "lat": 17.44335,
+      "lon": 78.387667,
+      "landmark": "Near Vittal Rao Nagar"
+    },
+    {
+      "name": "White House Pharmacy",
+      "id": "node/6208338885",
+      "area": "Near Lakdi-ka-pul",
+      "lat": 17.402678,
+      "lon": 78.461108
+    },
+    {
+      "name": "S K MEDICALS",
+      "id": "node/6209990986",
+      "area": "Near Nampally",
+      "lat": 17.396441,
+      "lon": 78.465529,
+      "landmark": "Near Red Hills"
+    },
+    {
+      "name": "Ayyappa Medical Stores",
+      "id": "node/6213305586",
+      "area": "Near Medpally",
+      "lat": 17.402175,
+      "lon": 78.606286
+    },
+    {
+      "name": "Pradhan Manthri Bharatiya Jan Aushadhi Kendra",
+      "id": "node/6222437288",
+      "area": "Near Nampally",
+      "lat": 17.397263,
+      "lon": 78.462798,
+      "landmark": "Near Red Hills"
+    },
+    {
+      "name": "Amruth",
+      "id": "node/6244371388",
+      "area": "Near Khairatabad",
+      "lat": 17.408982,
+      "lon": 78.46205
+    },
+    {
+      "name": "Key Pharmacy",
+      "id": "node/6244580285",
+      "area": "Near Khairatabad",
+      "lat": 17.408658,
+      "lon": 78.461813
+    },
+    {
+      "name": "Medplus",
+      "id": "node/6248961889",
+      "area": "Near KPHB Colony",
+      "lat": 17.484969,
+      "lon": 78.389642,
+      "landmark": "Near Phase 6"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6249182887",
+      "area": "Near KPHB Colony",
+      "lat": 17.486378,
+      "lon": 78.388344,
+      "landmark": "Near Phase 6"
+    },
+    {
+      "name": "Value Pharmacy",
+      "id": "node/6252082585",
+      "area": "Near Vijay Nagar Colony",
+      "lat": 17.401078,
+      "lon": 78.453696,
+      "landmark": "Near Shanti Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6253709485",
+      "area": "Near Langar Hauz",
+      "lat": 17.374376,
+      "lon": 78.418488,
+      "landmark": "Near Prashant Nagar"
+    },
+    {
+      "name": "Aditya Pharmacy",
+      "id": "node/6255304085",
+      "area": "Near KPHB Colony",
+      "lat": 17.485132,
+      "lon": 78.389546,
+      "landmark": "Near Phase 6"
+    },
+    {
+      "name": "Sree Sanjeevani Pharmacy",
+      "id": "node/6255318385",
+      "area": "Near Kukatpally",
+      "lat": 17.493897,
+      "lon": 78.402385
+    },
+    {
+      "name": "Mediplus Pharmacy",
+      "id": "node/6263600286",
+      "area": "Near Uppal",
+      "lat": 17.407232,
+      "lon": 78.556646,
+      "landmark": "Near Bank Colony"
+    },
+    {
+      "name": "Nandini Pharmacy",
+      "id": "node/6263697387",
+      "area": "Near Uppal",
+      "lat": 17.406201,
+      "lon": 78.555668,
+      "landmark": "Near Prashanth Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6273900186",
+      "area": "Near KPHB Colony",
+      "lat": 17.494388,
+      "lon": 78.398461
+    },
+    {
+      "name": "Sai medical shop",
+      "id": "node/6308262618",
+      "area": "Near Jawahar Nagar",
+      "lat": 17.410213,
+      "lon": 78.492397,
+      "landmark": "Near Jawahar Nagar"
+    },
+    {
+      "name": "Surya Medical & General Stores",
+      "id": "node/6308262631",
+      "area": "Near Gandhi Nagar",
+      "lat": 17.4114,
+      "lon": 78.492154,
+      "landmark": "Near Jawahar Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6451226171",
+      "area": "Near Chandanagar",
+      "lat": 17.492211,
+      "lon": 78.331551,
+      "landmark": "Near HUDA Colony"
+    },
+    {
+      "name": "Rex Kare",
+      "id": "node/6575821831",
+      "area": "Near Nacharam Industrial Area",
+      "lat": 17.417701,
+      "lon": 78.566015,
+      "landmark": "Near New Hema Nagar"
+    },
+    {
+      "name": "Medicare Medical And General Stores",
+      "id": "node/6575821851",
+      "area": "Near Nacharam Industrial Area",
+      "lat": 17.417981,
+      "lon": 78.566465,
+      "landmark": "Near New Hema Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/6581371231",
+      "area": "Near Nacharam Industrial Area",
+      "lat": 17.420185,
+      "lon": 78.564638,
+      "landmark": "Near New Hema Nagar"
+    },
+    {
+      "name": "Sai Ram Medical & General Stores",
+      "id": "node/6593421966",
+      "area": "Near Nacharam Industrial Area",
+      "lat": 17.420867,
+      "lon": 78.564423,
+      "landmark": "Near New Hema Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6632844430",
+      "area": "Near Nacharam Industrial Area",
+      "lat": 17.418995,
+      "lon": 78.565342,
+      "landmark": "Near New Hema Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy - Namalagundy",
+      "id": "node/6773025656",
+      "area": "Near Sitaphalmandi",
+      "lat": 17.42322,
+      "lon": 78.513801,
+      "landmark": "Near Skandagiri"
+    },
+    {
+      "name": "Med Plus",
+      "id": "node/6773025661",
+      "area": "Near Sitaphalmandi",
+      "lat": 17.424486,
+      "lon": 78.515862,
+      "landmark": "Near Sri Rayapatnam"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6822126490",
+      "area": "Near Qutubullapur",
+      "lat": 17.495606,
+      "lon": 78.452513,
+      "landmark": "Near Chintal Bus stop"
+    },
+    {
+      "name": "Q City Medical",
+      "id": "node/6822126521",
+      "area": "Near Financial District",
+      "lat": 17.427342,
+      "lon": 78.326194
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/6822126524",
+      "area": "Near Vengal Rao Nagar",
+      "lat": 17.44175,
+      "lon": 78.439089,
+      "landmark": "Near Madhura Nagar"
+    },
+    {
+      "name": "Madhavi Medical & General Store",
+      "id": "node/6822126545",
+      "area": "Near Gajularamaram",
+      "lat": 17.539798,
+      "lon": 78.436338,
+      "landmark": "Near Sivalaya Nagar Colony"
+    },
+    {
+      "name": "Srikara Medical Store",
+      "id": "node/6822126561",
+      "area": "Near Madinaguda",
+      "lat": 17.491999,
+      "lon": 78.348132,
+      "landmark": "Near Mythrinagar"
+    },
+    {
+      "name": "Sapthagiri Medical & General Store",
+      "id": "node/6822126587",
+      "area": "Near Mailardevpally",
+      "lat": 17.322656,
+      "lon": 78.430343,
+      "landmark": "Near Adarsh Nagar"
+    },
+    {
+      "name": "Raghavendra Medical",
+      "id": "node/6822126602",
+      "area": "Near Moosapet",
+      "lat": 17.469806,
+      "lon": 78.423691,
+      "landmark": "Near Sardar Patel Nagar"
+    },
+    {
+      "name": "People's Pharmacy",
+      "id": "node/6822126604",
+      "area": "Near Gajularamaram",
+      "lat": 17.539086,
+      "lon": 78.43375,
+      "landmark": "Near Sivalaya Nagar Colony"
+    },
+    {
+      "name": "Sree Rajarajeshwara Medical And General Store",
+      "id": "node/6822126625",
+      "area": "Near Balaji Nagar",
+      "lat": 17.512415,
+      "lon": 78.557516
+    },
+    {
+      "name": "Value Pharmacy",
+      "id": "node/6822126643",
+      "area": "Near KPHB Colony",
+      "lat": 17.493271,
+      "lon": 78.397885
+    },
+    {
+      "name": "People's Pharmacy",
+      "id": "node/6822126652",
+      "area": "Near Vengal Rao Nagar",
+      "lat": 17.440942,
+      "lon": 78.439183,
+      "landmark": "Near Madhura Nagar"
+    },
+    {
+      "name": "Bhavani Medical Shop",
+      "id": "node/6847914718",
+      "area": "Near Vengal Rao Nagar",
+      "lat": 17.43898,
+      "lon": 78.437079,
+      "landmark": "Near Madhura Nagar"
+    },
+    {
+      "name": "Health care Medical and General store",
+      "id": "node/6850830247",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.45539,
+      "lon": 78.49807,
+      "landmark": "Near Vikrampuri"
+    },
+    {
+      "name": "Chandik medical stores",
+      "id": "node/6850830272",
+      "area": "Near Vengal Rao Nagar",
+      "lat": 17.440637,
+      "lon": 78.438049,
+      "landmark": "Near Madhura Nagar"
+    },
+    {
+      "name": "Aditya Medical Hall",
+      "id": "node/6853049501",
+      "area": "Near Moosapet",
+      "lat": 17.46941,
+      "lon": 78.422626,
+      "landmark": "Near Sardar Patel Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7008010798",
+      "area": "Near Madinaguda",
+      "lat": 17.497111,
+      "lon": 78.340169,
+      "landmark": "Near Sri Durga Colony"
+    },
+    {
+      "name": "Hetero pharmacy",
+      "id": "node/7021286970",
+      "area": "Near Madhapur",
+      "lat": 17.444182,
+      "lon": 78.386775,
+      "landmark": "Near Vittal Rao Nagar"
+    },
+    {
+      "name": "Care Pharmacy",
+      "id": "node/7021303751",
+      "area": "Near Madhapur",
+      "lat": 17.442984,
+      "lon": 78.387339,
+      "landmark": "Near Vittal Rao Nagar"
+    },
+    {
+      "name": "Siddha Nagarjuna Ayurveda pharmacy",
+      "id": "node/7025820829",
+      "area": "Near Madhapur",
+      "lat": 17.447881,
+      "lon": 78.390509,
+      "landmark": "Near Ayyappa Society Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7025820892",
+      "area": "Near Madhapur",
+      "lat": 17.441301,
+      "lon": 78.39124
+    },
+    {
+      "name": "Manikanta medical hall",
+      "id": "node/7113869985",
+      "area": "Near Saidabad",
+      "lat": 17.362428,
+      "lon": 78.509215,
+      "landmark": "Near Akbarbagh"
+    },
+    {
+      "name": "Care medical shop",
+      "id": "node/7114512486",
+      "area": "Near Ameerpet",
+      "lat": 17.4403,
+      "lon": 78.447178,
+      "landmark": "Near Srinivas Nagar"
+    },
+    {
+      "name": "Value Pharmacy",
+      "id": "node/7135117065",
+      "area": "Near Shaikpet",
+      "lat": 17.403178,
+      "lon": 78.389946,
+      "landmark": "Near Tana shah Nagar"
+    },
+    {
+      "name": "Manasa Medical & General Store",
+      "id": "node/7160861385",
+      "area": "Near Jagadgirigutta",
+      "lat": 17.514822,
+      "lon": 78.440811,
+      "landmark": "Near Srinivas Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7174129261",
+      "area": "Near BHEL Township",
+      "lat": 17.51177,
+      "lon": 78.301817,
+      "landmark": "Near Shirdi Sai Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7244017397",
+      "area": "Near Bandlaguda",
+      "lat": 17.370068,
+      "lon": 78.572485
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7244226226",
+      "area": "Near Nagaram",
+      "lat": 17.493754,
+      "lon": 78.605889
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7244271146",
+      "area": "Near Miyapur",
+      "lat": 17.494136,
+      "lon": 78.358823,
+      "landmark": "Near Madhava Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7244487805",
+      "area": "Near Mehdipatnam",
+      "lat": 17.394375,
+      "lon": 78.440226,
+      "landmark": "Near Humayun Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7244487806",
+      "area": "Near Mehdipatnam",
+      "lat": 17.394446,
+      "lon": 78.439317
+    },
+    {
+      "name": "Pharmacie Principale",
+      "id": "node/7246495611",
+      "area": "Near Gajularamaram",
+      "lat": 17.523131,
+      "lon": 78.418647
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7246516887",
+      "area": "Near Jagadgirigutta",
+      "lat": 17.499638,
+      "lon": 78.415971,
+      "landmark": "Near Sai Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7246564079",
+      "area": "Near LB Nagar",
+      "lat": 17.347431,
+      "lon": 78.547562,
+      "landmark": "Near Bahadurguda"
+    },
+    {
+      "name": "Maruthi Medicals",
+      "id": "node/7386371985",
+      "area": "Near Qutubullapur",
+      "lat": 17.516822,
+      "lon": 78.442528,
+      "landmark": "Near Srinivas Nagar"
+    },
+    {
+      "name": "Thirumala Medical Store",
+      "id": "node/7608585725",
+      "area": "Near Secunderabad",
+      "lat": 17.438755,
+      "lon": 78.498942
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/7698850605",
+      "area": "Near SR Nagar",
+      "lat": 17.441551,
+      "lon": 78.445508,
+      "landmark": "Near Srinivas Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/7860508776",
+      "area": "Near Miyapur",
+      "lat": 17.497949,
+      "lon": 78.357379
+    },
+    {
+      "name": "RK Medical & General Store",
+      "id": "node/7925063685",
+      "area": "Shapur Nagar",
+      "lat": 17.516978,
+      "lon": 78.441857
+    },
+    {
+      "name": "Devi Medicals",
+      "id": "node/8110903449",
+      "area": "Near Gaddiannaram",
+      "lat": 17.364449,
+      "lon": 78.526062
+    },
+    {
+      "name": "Surya Medicals",
+      "id": "node/8110903450",
+      "area": "Near Gaddiannaram",
+      "lat": 17.364239,
+      "lon": 78.526155
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/8113850345",
+      "area": "Near Uppal",
+      "lat": 17.408451,
+      "lon": 78.569778,
+      "landmark": "Near Amrutha Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/8193147567",
+      "area": "Near Pragathi Nagar",
+      "lat": 17.521845,
+      "lon": 78.396573
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/8233040767",
+      "area": "Near Uppal",
+      "lat": 17.407574,
+      "lon": 78.556496,
+      "landmark": "Near Bank Colony"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/8386201170",
+      "area": "Near Saroor Nagar",
+      "lat": 17.361973,
+      "lon": 78.530389,
+      "landmark": "Near Vivekananda Nagar"
+    },
+    {
+      "name": "Ankor Pharmacy",
+      "id": "node/8386288784",
+      "area": "Near Pragathi Nagar",
+      "lat": 17.517711,
+      "lon": 78.396047
+    },
+    {
+      "name": "Aditya Pharmacy",
+      "id": "node/8386506462",
+      "area": "Near Miyapur",
+      "lat": 17.505561,
+      "lon": 78.362153,
+      "landmark": "Near Jayaprakash Narayan Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/8386722694",
+      "area": "Near Qutubullapur",
+      "lat": 17.49557,
+      "lon": 78.464557,
+      "landmark": "Near Bapu Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/8386722695",
+      "area": "Near Qutubullapur",
+      "lat": 17.495401,
+      "lon": 78.464754,
+      "landmark": "Near Bapu Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/8386742636",
+      "area": "Near KPHB Colony",
+      "lat": 17.474942,
+      "lon": 78.388998,
+      "landmark": "Near APHB Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/8387042814",
+      "area": "Near Marredpally",
+      "lat": 17.454683,
+      "lon": 78.501978,
+      "landmark": "Near Vikrampuri"
+    },
+    {
+      "name": "Gayathri Medical Stores",
+      "id": "node/8387042815",
+      "area": "Near Marredpally",
+      "lat": 17.454621,
+      "lon": 78.501754,
+      "landmark": "Near Vikrampuri"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/8387042818",
+      "area": "Near Marredpally",
+      "lat": 17.45515,
+      "lon": 78.503388,
+      "landmark": "Near Vijayapuri Colony"
+    },
+    {
+      "name": "Venkat Pharma Limited",
+      "id": "node/8891813164",
+      "area": "Near Banjara Hills",
+      "lat": 17.425812,
+      "lon": 78.432987,
+      "landmark": "Near Kamalapuri Colony"
+    },
+    {
+      "name": "Sai Shanmukha Generic Medical Stores",
+      "id": "node/8892679280",
+      "area": "Near Borabanda",
+      "lat": 17.451928,
+      "lon": 78.423014,
+      "landmark": "Near Kalyan Nagar"
+    },
+    {
+      "name": "Hetro Pharamarcy",
+      "id": "node/8892679282",
+      "area": "Near Borabanda",
+      "lat": 17.453242,
+      "lon": 78.423299,
+      "landmark": "Near Kalyan Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/8892679283",
+      "area": "Near Borabanda",
+      "lat": 17.454569,
+      "lon": 78.423564,
+      "landmark": "Near Kalyan Nagar"
+    },
+    {
+      "name": "Ayurvedic Pharmacy",
+      "id": "node/8909248541",
+      "area": "Near Erragadda",
+      "lat": 17.44846,
+      "lon": 78.432718
+    },
+    {
+      "name": "Esra Pharmacy",
+      "id": "node/9885108806",
+      "area": "Near Moghalpura",
+      "lat": 17.356567,
+      "lon": 78.473686
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/10244211029",
+      "area": "Near Nacharam",
+      "lat": 17.423515,
+      "lon": 78.547501,
+      "landmark": "Near HMT Nagar"
+    },
+    {
+      "name": "Generic Medical Store",
+      "id": "node/10277935129",
+      "area": "Near Dilsukh Nagar",
+      "lat": 17.367742,
+      "lon": 78.527337,
+      "landmark": "Near Lalitha Nagar"
+    },
+    {
+      "name": "Pharma Hub",
+      "id": "node/10279859229",
+      "area": "Near Vanasthalipuram",
+      "lat": 17.330878,
+      "lon": 78.569113
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/10279859231",
+      "area": "Near Vanasthalipuram",
+      "lat": 17.330777,
+      "lon": 78.569082
+    },
+    {
+      "name": "Sana Pharmacy",
+      "id": "node/10732459537",
+      "area": "Near Manikonda",
+      "lat": 17.392948,
+      "lon": 78.388071,
+      "landmark": "Near Alijapur"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/10806671041",
+      "area": "Near Nagaram",
+      "lat": 17.491735,
+      "lon": 78.598695
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/10806838125",
+      "area": "Near Saket",
+      "lat": 17.501456,
+      "lon": 78.589961
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/11015905458",
+      "area": "Near Somajiguda",
+      "lat": 17.425364,
+      "lon": 78.456876
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/11447355789",
+      "area": "Near Gandipet",
+      "lat": 17.385487,
+      "lon": 78.330392
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/11690766694",
+      "area": "Near AS Rao Nagar",
+      "lat": 17.4737,
+      "lon": 78.550801,
+      "landmark": "Near Geetha Nagar"
+    },
+    {
+      "name": "Mesan pharmacy diagnostics",
+      "id": "node/11690910158",
+      "area": "Near AS Rao Nagar",
+      "lat": 17.474637,
+      "lon": 78.551274,
+      "landmark": "Near Geetha Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/11770988845",
+      "area": "Near Jubilee Hills",
+      "lat": 17.428881,
+      "lon": 78.409505
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/12410904324",
+      "area": "Near Pragathi Nagar",
+      "lat": 17.511343,
+      "lon": 78.406494,
+      "landmark": "Near Dattatreya Colony"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/12462528092",
+      "area": "Near Nallakunta",
+      "lat": 17.393936,
+      "lon": 78.509635,
+      "landmark": "Near Tilak Nagar"
+    },
+    {
+      "name": "Sree Adithya Pharmacy",
+      "id": "node/12854654626",
+      "area": "Near Jagadgirigutta",
+      "lat": 17.506851,
+      "lon": 78.42864,
+      "landmark": "Near Maqdum Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/13131351839",
+      "area": "Near Mansoorabad",
+      "lat": 17.351046,
+      "lon": 78.56505,
+      "landmark": "Near Vinayak Nagar"
+    },
+    {
+      "name": "Anukar Pharmacy",
+      "id": "node/13208186045",
+      "area": "Near Panjagutta",
+      "lat": 17.422904,
+      "lon": 78.4548
+    },
+    {
+      "name": "Haryansh Pharmacy",
+      "id": "node/13285248847",
+      "area": "Near Gachibowli",
+      "lat": 17.448613,
+      "lon": 78.360851,
+      "landmark": "Near Anjaiah Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "node/13285248849",
+      "area": "Near Gachibowli",
+      "lat": 17.448561,
+      "lon": 78.361065,
+      "landmark": "Near Anjaiah Nagar"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/13295366152",
+      "area": "Near Ameerpet",
+      "lat": 17.435847,
+      "lon": 78.444513,
+      "landmark": "Near Yellareddyguda"
+    },
+    {
+      "name": "Swathi medical shop",
+      "id": "node/13335606971",
+      "area": "Near Qutubullapur",
+      "lat": 17.493876,
+      "lon": 78.451747,
+      "landmark": "Near Chintal Bus stop"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/13415037902",
+      "area": "Near Vidyanagar",
+      "lat": 17.405719,
+      "lon": 78.511274
+    },
+    {
+      "name": "Devi Santoshi Medical shop",
+      "id": "node/13482366815",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.457313,
+      "lon": 78.488292,
+      "landmark": "Near Sikh Village"
+    },
+    {
+      "name": "APR Pharmacy",
+      "id": "node/13965391463",
+      "area": "Near Financial District",
+      "lat": 17.425989,
+      "lon": 78.328616
+    },
+    {
+      "name": "Vaishnavi Pharmacy",
+      "id": "node/14062515335",
+      "area": "Near Peerzadiguda",
+      "lat": 17.39131,
+      "lon": 78.607557,
+      "landmark": "Near Parvathapuram"
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "node/14364578291",
+      "area": "Near Kukatpally",
+      "lat": 17.484136,
+      "lon": 78.411875,
+      "landmark": "Near Balaji Nagar"
+    },
+    {
+      "name": "SVS Medicals",
+      "id": "node/14489282727",
+      "area": "Near Satavahana Nagar",
+      "lat": 17.511014,
+      "lon": 78.406919,
+      "landmark": "Near Dattatreya Colony"
+    },
+    {
+      "name": "Prasanna Medicals",
+      "id": "node/14489282737",
+      "area": "Near Satavahana Nagar",
+      "lat": 17.509464,
+      "lon": 78.407467,
+      "landmark": "Near Dattatreya Colony"
+    },
+    {
+      "name": "Tulasi medical and general stores",
+      "id": "way/265631698",
+      "area": "Near Gandhi Nagar",
+      "lat": 17.413109,
+      "lon": 78.48967
+    },
+    {
+      "name": "Apollo Pharmacy",
+      "id": "way/357359274",
+      "area": "Near Chaitanyapuri",
+      "lat": 17.390024,
+      "lon": 78.530184,
+      "landmark": "Near Srinivasapuram Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "way/357414074",
+      "area": "Near Uppal",
+      "lat": 17.401137,
+      "lon": 78.566762,
+      "landmark": "Near Santhi Nagar"
+    },
+    {
+      "name": "Surya Medicals",
+      "id": "way/413585727",
+      "area": "Near Secunderabad",
+      "lat": 17.4364,
+      "lon": 78.488919,
+      "landmark": "Near Jawahar Nagar Colony"
+    },
+    {
+      "name": "MedPlus",
+      "id": "way/776426339",
+      "area": "Near Dilsukh Nagar",
+      "lat": 17.370748,
+      "lon": 78.526945,
+      "landmark": "Near Durga Nagar"
+    },
+    {
+      "name": "MedPlus",
+      "id": "way/1082939673",
+      "area": "Near Gunrock Enclave",
+      "lat": 17.475982,
+      "lon": 78.483453,
+      "landmark": "Near Lal Bahadur Nagar Colony"
+    }
+  ]
+}
